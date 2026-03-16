@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>6-Month Lesson Library</title>
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body data-page="library">
+    <div class="container">
+      <header class="hero small-hero">
+        <a class="back-link" href="index.html">← Back</a>
+        <div class="brand-bar">
+          <img class="brand-logo" src="assets/edulesa-logo.jpg" alt="EDULESA Kaya logo" />
+          <div class="brand-copy">
+            <small>EDULESA Kaya</small>
+            <h1>6-Month Lesson Library</h1>
+          </div>
+        </div>
+        <p>Week-by-week class plan for Saturday, Sunday, and daily home practice.</p>
+        <div class="readonly-note">🔒 Read-only learning content • Only EDULESA can update published site files</div>
+      </header>
+
+      
+      <div class="readonly-panel protected-content">
+        এই ওয়েবসাইটের learning content শুধুমাত্র EDULESA update করবে। সাধারণ visitor content edit বা save করে site-এ change করতে পারবে না। Local browser tools দিয়ে কেউ নিজের screen-এ কিছু বদলালেও published website বদলাবে না।
+      </div>
+      <section class="section-card">
+        <div class="library-intro">
+          <div class="info-chip">🗣️ Spoken English</div>
+          <div class="info-chip">💻 Computer Learning</div>
+          <div class="info-chip">🪞 Mirror Practice</div>
+          <div class="info-chip">🎙️ Voice Recording</div>
+        </div>
+        <h2>Weekly Roadmap</h2>
+        <p>Tap any week to see the full classroom focus and home practice plan.</p>
+        <div class="topic-grid" id="libraryWeeks"></div>
+      </section>
+
+      <section class="lesson-card" id="libraryView"></section>
+    </div>
+    <script src="assets/data.js"></script>
+    <script src="assets/app.js"></script>
+      <script src="assets/protect.js"></script>
+  </body>
+</html>

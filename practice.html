@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Practice with GPT</title>
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body data-page="practice">
+    <div class="container">
+      <header class="hero small-hero">
+        <a class="back-link" href="index.html">← Back</a>
+        <div class="brand-bar">
+          <img class="brand-logo" src="assets/edulesa-logo.jpg" alt="EDULESA Kaya logo" />
+          <div class="brand-copy">
+            <small>EDULESA Kaya</small>
+            <h1>Practice with GPT</h1>
+          </div>
+        </div>
+        <p>Guided GPT practice page with easier instructions for students and teachers.</p>
+        <div class="readonly-note">🔒 Read-only learning content • Only EDULESA can update published site files</div>
+      </header>
+
+      <section class="chat-card">
+        <h3>Practice with GPT</h3>
+        <p>Choose one topic, type the student answer, then get a guided correction flow.</p>
+
+        <div class="form-row">
+          <div>
+            <label for="studentName">Student name</label>
+            <input id="studentName" type="text" placeholder="Enter student name" />
+          </div>
+          <div>
+            <label for="languageMode">Answer mode</label>
+            <select id="languageMode">
+              <option value="both">Bengali + Simple English</option>
+              <option value="english">Simple English</option>
+              <option value="bengali">Bengali</option>
+            </select>
+          </div>
+        </div>
+
+        <label for="topicSelect">Choose topic</label>
+        <select id="topicSelect"></select>
+
+        <div class="prompt-hint" id="promptHint"></div>
+
+        <label for="studentInput">Student answer</label>
+        <textarea id="studentInput" rows="6" placeholder="Example: My name is Raju. I study in class 7."></textarea>
+
+        <div class="actions">
+          <button class="action-btn primary" id="askGptBtn">Ask GPT Coach</button>
+          <button class="action-btn secondary" id="fillExampleBtn">Fill Example</button>
+        </div>
+
+        <div class="response-box" id="gptResponse">Type an answer and press Ask GPT Coach.</div>
+      </section>
+    </div>
+    <script src="assets/data.js"></script>
+    <script src="assets/app.js"></script>
+      <script src="assets/protect.js"></script>
+  </body>
+</html>
